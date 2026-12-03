@@ -67,4 +67,4 @@ for(let x of fs){let d=[];for(let r of x.R){if(r[0]==1){let g=at[r[2]*32+r[1]];i
 for(let x of fs){let s=[...x.d],w=new Set;while(s.length){let v=s.pop();if(v==x){x.z=1;break}for(let u of v.d)if(!w.has(u)){w.add(u);s.push(u)}}}
 return fs.map(x=>x.n+'\t'+fm(vl(x.c,x.r))+'\n').join('')}
 const I=process.env.MAKEFUN_INPUT_DIR??'/input',O=process.env.MAKEFUN_OUTPUT_DIR??'/output';
-fs.readdirSync(I).forEach(id=>{fs.mkdirSync(O+'/'+id,{recursive:1});fs.writeFileSync(O+'/'+id+'/values.txt',solve(fs.readFileSync(I+'/'+id+'/workbook.txt','utf8')))});
+fs.readdirSync(I).forEach(id=>{fs.mkdirSync(O+'/'+id,{recursive:true});fs.writeFileSync(O+'/'+id+'/values.txt',solve(fs.readFileSync(I+'/'+id+'/workbook.txt','utf8')))});
